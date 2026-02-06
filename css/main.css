@@ -1,0 +1,26 @@
+a{
+    color: brown;
+}
+
+a:visited{
+    color: aliceblue;
+}
+
+a:active{
+    color:brown
+}
+
+h1{
+    background-color: brown;
+}
+
+h2{
+    background-color: brown;
+}
+
+table, tr , th, td, caption {
+    border: 1px solid brown;
+    font-family: 'Courier New', Courier, monospace;
+    border-collapse:collapse;
+    padding: 0.5rem;
+}
